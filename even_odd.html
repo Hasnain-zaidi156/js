@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Even & Odd using browser.</title>
+</head>
+<body>
+    <h1>Even/Odd Checker</h1>
+    <p>Input Number Here!</p>
+    <input type="number" id="num">
+    <br>
+    <button onclick="checkEvenOdd()">Check</button>
+    <h4>Result</h4>
+    <div id="result"></div>
+    <script>
+        function checkEvenOdd(){
+            let h = document.getElementById("num").value;
+            let num = Number(h)
+            if(isNaN(num)){
+                document.getElementById("result").innerHTML="Enter a number not accept alphabet.";
+            }else{
+                if(num % 2 === 0) {
+                    document.getElementById("result").innerHTML = "Number is Even.";
+                }else{
+                    document.getElementById("result").innerHTML = "Number is Odd.";
+                }
+            }
+        }
+    </script>
+</body>
+</html>

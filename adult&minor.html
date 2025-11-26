@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adult & Minor</title>
+</head>
+<body>
+    <h1>Adult and Minor Checker</h1>
+    <p>Enter your Age!</p>
+    <input type="number" name="" id="age">
+    <br>
+    <button onclick="checkage()">Check</button>
+    <h4>Result</h4>
+    <div id="result"></div>
+    <script>
+        function checkage(){
+            let ages= document.getElementById("age").value;
+            let age= Number(ages);
+            if(isNaN(age)){
+                document.getElementById("result").innerHTML="Enter your Right age";
+            }else{
+                if(age >=18){
+                    document.getElementById("result").innerHTML="You are Adult"
+                }else{
+                    document.getElementById("result").innerHTML="You are Younger"
+                }
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greatest of Two Numbers</title>
+</head>
+<body>
+    <h1>Greatest of Two Numbers</h1>
+    <p>Enter First Number</p>
+    <input type="number" id="a">
+    <p>Enter Second Number</p>
+    <input type="number" id="b">
+    <br>
+    <button onclick="findGreater()">Check</button>
+    <h4>Result</h4>
+    <div id="result"></div>
+    <script>
+        function findGreater(){
+            let n1= Number(document.getElementById("a").value);
+            let n2= Number(document.getElementById("b").value);
+
+            if(isNaN(n1) || isNaN(n2)){
+                document.getElementById("result").innerHTML = "Enter Right Number.";
+                return;
+            }
+            if(n1>n2){
+                document.getElementById("result").innerHTML = "First Number is grater.";
+            }else if (n2>n1){
+                document.getElementById("result").innerHTML = "Second Number is grater.";
+            }else{
+                document.getElementById("result").innerHTML = "Those Number are same.";
+            }
+        }
+    </script>
+</body>
+</html>
